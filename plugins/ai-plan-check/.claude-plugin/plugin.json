@@ -1,0 +1,12 @@
+{
+  "name": "ai-plan-check",
+  "version": "1.0.0",
+  "description": "Seats or usage-based pricing? Checks if each person is on the right AI plan and what to switch",
+  "author": {
+    "name": "RideAlong",
+    "url": "https://joinridealong.com"
+  },
+  "homepage": "https://joinridealong.com/blog/seats-or-tokens/",
+  "repository": "https://github.com/danielthedm/ridealong-skills",
+  "license": "MIT"
+}

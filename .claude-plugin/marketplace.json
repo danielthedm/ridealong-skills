@@ -1,0 +1,15 @@
+{
+  "name": "ridealong-skills",
+  "description": "Open-source agent skills from RideAlong for understanding and controlling AI spend",
+  "owner": {
+    "name": "RideAlong",
+    "url": "https://joinridealong.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-plan-check",
+      "source": "./plugins/ai-plan-check",
+      "description": "Seats or usage-based pricing? Checks if each person is on the right AI plan and what to switch"
+    }
+  ]
+}

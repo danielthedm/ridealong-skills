@@ -1,0 +1,7 @@
+user,tool,plan,billing,seat_price,cheaper_plan_price,active_days_30d,limit_hits_30d,interactive,model,input_tokens_30d,output_tokens_30d,cached_input_tokens_30d,usage_cost_30d
+priya,chat-assistant,team,seat,30,20,22,0,yes,example-large,1200000,300000,,
+marco,chat-assistant,team,seat,30,20,2,0,yes,,,,,
+lena,chat-assistant,team,seat,30,20,9,0,yes,example-large,250000,60000,,
+sam,coding-agent,pro,seat,20,,26,6,yes,,,,,85
+ops-pipeline,model-api,pay-as-you-go,usage,,,30,0,no,example-small,90000000,12000000,40000000,
+jo,model-api,pay-as-you-go,usage,30,,18,0,yes,,,,,64

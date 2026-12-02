@@ -1,0 +1,8 @@
+{
+  "as_of": "EXAMPLE ONLY: replace with the date you copied the rates",
+  "source": "Paste the vendor pricing page URL for each model here",
+  "models": {
+    "example-large": { "input_per_mtok": 3.00, "output_per_mtok": 15.00 },
+    "example-small": { "input_per_mtok": 0.25, "output_per_mtok": 1.25, "cached_input_per_mtok": 0.03 }
+  }
+}
